@@ -82,7 +82,7 @@ Release Managers coordinate release readiness, schedules, communications, and ro
 
 ### Responsibilities
 - Maintain the release calendar and release plan
-- Confirm that acceptance criteria, CI checks, security reviews, and smoke tests are complete
+- Confirm acceptance criteria, CI checks, security reviews, and smoke tests are complete
 - Coordinate deployment windows and stakeholder announcements
 - Lead rollback decisions and coordinate post-release verification
 
@@ -213,7 +213,7 @@ Support/Operations Leads represent operational readiness, monitoring, runbook ow
 - Incident updates and known-issue communication with stakeholders
 
 ### Interactions with Existing Roles
-- Works with Release Managers and Developers on deployment steps, observability, rollback, and supportability.
+- Works with Release Managers and Developers on deployment, observability, rollback, and supportability.
 - Works with Project Managers to identify operational risks and resource needs.
 - Works with QA/Testing and Security on validation and incident scenarios.
 - Provides stakeholder-facing teams with service impacts, support guidance, and status updates.
